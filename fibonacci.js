@@ -12,3 +12,5 @@ while (resutado => x) {
     console.log(resultado + resultado)
     resultado++
 }
+
+//
